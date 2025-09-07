@@ -21,4 +21,4 @@ These are some of the features we plan to integrate into our application!
 - **Database**: MySQL
 
 # Contribute!
-To get started, read up on our [**Rules and Guidelines**](https://github.com/DevDogs-UGA/Optimal-Schedule-Builder/wiki/Rules-and-Guidelines) to find out how to contribute!
+To get started, read up on our [**Rules and Guidelines**](https://github.com/DevDogs-UGA/Community-Resource-Forum/wiki/Rules-and-Guidelines) to find out how to contribute!
