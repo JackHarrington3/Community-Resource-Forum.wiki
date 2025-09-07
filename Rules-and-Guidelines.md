@@ -15,7 +15,7 @@ Be **respectful** of others.
 
 ### To find out what to contribute
 
-1. **Go** to [[UGA Optimal Schedule Builder Project](https://github.com/orgs/DevDogs-UGA/projects/3/views/10)](https://github.com/orgs/DevDogs-UGA/projects/3/views/10) page on GitHub.
+1. **Go** to the project's [Issues](https://github.com/DevDogs-UGA/Community-Resource-Forum/issues) page on GitHub.
 2. **Find** an issue with **No Assignees** that you would like to work on.
 3. **Read** the issue’s **description** to understand the **complexity** and **scope** of the issue.
 4. **Assign** yourself to the issue and **get started working on it**!
