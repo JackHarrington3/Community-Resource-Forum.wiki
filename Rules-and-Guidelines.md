@@ -15,28 +15,28 @@ Be **respectful** of others.
 
 ### To find out what to contribute
 
-1. **Go** to [[UGA Optimal Schedule Builder Project](https://github.com/orgs/DevDogs-UGA/projects/3/views/10)](https://github.com/orgs/DevDogs-UGA/projects/3/views/10) page on GitHub
-2. **Find** an issue with **No Assignees** that you would like to work on
-3. **Read** the issue’s **description** to understand the **complexity** and **scope** of the issue
+1. **Go** to [[UGA Optimal Schedule Builder Project](https://github.com/orgs/DevDogs-UGA/projects/3/views/10)](https://github.com/orgs/DevDogs-UGA/projects/3/views/10) page on GitHub.
+2. **Find** an issue with **No Assignees** that you would like to work on.
+3. **Read** the issue’s **description** to understand the **complexity** and **scope** of the issue.
 4. **Assign** yourself to the issue and **get started working on it**!
 
 ### Issues requiring code changes
 
 1. **Fork** the repository!
-2. **Clone** the forked repository on your local computer
-3. **Work** on implementing the tasks to the cloned repository
-4. **Push** changes to the forked repository
+2. **Clone** the forked repository on your local computer.
+3. **Work** on implementing the tasks to the cloned repository.
+4. **Push** changes to the forked repository.
 
 ### Submitting your contribution (without code changes)
 
-1. For issues that do not require code changes, your contribution should be written in the issue itself as a form of comments
-2. If you believe you have completed the tasks given in the issue, then notify your team lead
-3. If your contribution satisfies the given tasks, then the team lead will close the issue and your contribution will be recorded
+1. For issues that do not require code changes, your contribution should be written in the issue itself as a form of comments.
+2. If you believe you have completed the tasks given in the issue, then notify your team lead.
+3. If your contribution satisfies the given tasks, then the team lead will close the issue and your contribution will be recorded.
 
 ### Submitting your contribution (with code changes)
 
-1. For issues requiring code changes, create a pull request (PR) and link the PR to the relevant issue *(your team lead will be notified of the PR)*
-2. Your team lead will review the code changes to see if
+1. For issues requiring code changes, create a pull request (PR) and link the PR to the relevant issue *(your team lead will be notified of the PR)*.
+2. Your team lead will review the code changes to see if...
     1. the code works
     2. the code follows the **Programming Rules**
-3. If your contribution satisfies the given tasks and meets the guidelines, then the team lead will merge the PR, close the relevant issue, and your contribution will be recorded
+3. If your contribution satisfies the given tasks and meets the guidelines, then the team lead will merge the PR, close the relevant issue, and your contribution will be recorded.
