@@ -16,7 +16,7 @@ These are some of the features we plan to integrate into our application!
 <img alt="Drizzle" src="https://img.shields.io/badge/Drizzle_ORM-CADAF5?style=for-the-badge&logo=drizzle&logoColor=black" />
 <img alt="MySQL" src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
 
-- **Frontend**: Next.js, React, Tailwind CSS
+- **Frontend**: React, Next.js, Tailwind CSS
 - **Backend**: Next.js, Drizzle ORM
 - **Database**: MySQL
 
